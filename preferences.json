@@ -1,0 +1,33 @@
+[
+  {
+    "type": "checkbox",
+    "label": "Unload idle tabs automatically",
+    "property": "extensions.zen-tab-hibernator.enabled",
+    "defaultValue": true
+  },
+  {
+    "type": "string",
+    "label": "Idle minutes before a tab unloads (default 3, minimum 0.5)",
+    "property": "extensions.zen-tab-hibernator.timeout-minutes",
+    "defaultValue": "3",
+    "placeholder": "3"
+  },
+  {
+    "type": "checkbox",
+    "label": "Also unload pinned tabs inside spaces (essentials stay loaded)",
+    "property": "extensions.zen-tab-hibernator.unload-pinned",
+    "defaultValue": true
+  },
+  {
+    "type": "checkbox",
+    "label": "Keep tabs playing audio, in Picture-in-Picture, or sharing camera, microphone, or screen",
+    "property": "extensions.zen-tab-hibernator.skip-media",
+    "defaultValue": true
+  },
+  {
+    "type": "checkbox",
+    "label": "Log skipped tabs to the browser console",
+    "property": "extensions.zen-tab-hibernator.debug",
+    "defaultValue": false
+  }
+]

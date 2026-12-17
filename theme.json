@@ -1,0 +1,26 @@
+{
+  "id": "zen-tab-hibernator",
+  "name": "Zen Tab Hibernator",
+  "description": "Unloads tabs that stay unused for 3 minutes in every Zen space to free RAM.",
+  "author": "Lalo",
+  "version": "1.0.0",
+  "createdAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "tags": [
+    "tabs",
+    "memory",
+    "spaces",
+    "hibernation"
+  ],
+  "fork": [
+    "zen"
+  ],
+  "scripts": {
+    "zen-tab-hibernator.uc.js": {
+      "include": [
+        "chrome://browser/content/browser.xhtml"
+      ]
+    }
+  },
+  "preferences": "preferences.json"
+}
